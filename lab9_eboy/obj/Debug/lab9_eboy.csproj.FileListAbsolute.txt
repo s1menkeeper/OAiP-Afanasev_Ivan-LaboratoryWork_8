@@ -1,0 +1,34 @@
+C:\Users\Home\source\repos\lab9_eboy\lab9_eboy\obj\Debug\lab9_eboy.csproj.AssemblyReference.cache
+C:\Users\Home\source\repos\lab9_eboy\lab9_eboy\obj\Debug\AnalysisWindow.g.cs
+C:\Users\Home\source\repos\lab9_eboy\lab9_eboy\obj\Debug\MainWindow.g.cs
+C:\Users\Home\source\repos\lab9_eboy\lab9_eboy\obj\Debug\App.g.cs
+C:\Users\Home\source\repos\lab9_eboy\lab9_eboy\obj\Debug\lab9_eboy_MarkupCompile.cache
+C:\Users\Home\source\repos\lab9_eboy\lab9_eboy\obj\Debug\lab9_eboy_MarkupCompile.lref
+C:\Users\Home\source\repos\lab9_eboy\lab9_eboy\bin\Debug\lab9_eboy.exe.config
+C:\Users\Home\source\repos\lab9_eboy\lab9_eboy\bin\Debug\lab9_eboy.exe
+C:\Users\Home\source\repos\lab9_eboy\lab9_eboy\bin\Debug\lab9_eboy.pdb
+C:\Users\Home\source\repos\lab9_eboy\lab9_eboy\obj\Debug\AnalysisWindow.baml
+C:\Users\Home\source\repos\lab9_eboy\lab9_eboy\obj\Debug\MainWindow.baml
+C:\Users\Home\source\repos\lab9_eboy\lab9_eboy\obj\Debug\lab9_eboy.g.resources
+C:\Users\Home\source\repos\lab9_eboy\lab9_eboy\obj\Debug\lab9_eboy.Properties.Resources.resources
+C:\Users\Home\source\repos\lab9_eboy\lab9_eboy\obj\Debug\lab9_eboy.csproj.GenerateResource.cache
+C:\Users\Home\source\repos\lab9_eboy\lab9_eboy\obj\Debug\lab9_eboy.csproj.CoreCompileInputs.cache
+C:\Users\Home\source\repos\lab9_eboy\lab9_eboy\obj\Debug\lab9_eboy.exe
+C:\Users\Home\source\repos\lab9_eboy\lab9_eboy\obj\Debug\lab9_eboy.pdb
+C:\Users\Home\Downloads\апр (1)\lab9_eboy\lab9_eboy\bin\Debug\lab9_eboy.exe.config
+C:\Users\Home\Downloads\апр (1)\lab9_eboy\lab9_eboy\bin\Debug\lab9_eboy.exe
+C:\Users\Home\Downloads\апр (1)\lab9_eboy\lab9_eboy\bin\Debug\lab9_eboy.pdb
+C:\Users\Home\Downloads\апр (1)\lab9_eboy\lab9_eboy\obj\Debug\lab9_eboy.csproj.AssemblyReference.cache
+C:\Users\Home\Downloads\апр (1)\lab9_eboy\lab9_eboy\obj\Debug\AnalysisWindow.g.cs
+C:\Users\Home\Downloads\апр (1)\lab9_eboy\lab9_eboy\obj\Debug\MainWindow.g.cs
+C:\Users\Home\Downloads\апр (1)\lab9_eboy\lab9_eboy\obj\Debug\App.g.cs
+C:\Users\Home\Downloads\апр (1)\lab9_eboy\lab9_eboy\obj\Debug\lab9_eboy_MarkupCompile.cache
+C:\Users\Home\Downloads\апр (1)\lab9_eboy\lab9_eboy\obj\Debug\lab9_eboy_MarkupCompile.lref
+C:\Users\Home\Downloads\апр (1)\lab9_eboy\lab9_eboy\obj\Debug\AnalysisWindow.baml
+C:\Users\Home\Downloads\апр (1)\lab9_eboy\lab9_eboy\obj\Debug\MainWindow.baml
+C:\Users\Home\Downloads\апр (1)\lab9_eboy\lab9_eboy\obj\Debug\lab9_eboy.g.resources
+C:\Users\Home\Downloads\апр (1)\lab9_eboy\lab9_eboy\obj\Debug\lab9_eboy.Properties.Resources.resources
+C:\Users\Home\Downloads\апр (1)\lab9_eboy\lab9_eboy\obj\Debug\lab9_eboy.csproj.GenerateResource.cache
+C:\Users\Home\Downloads\апр (1)\lab9_eboy\lab9_eboy\obj\Debug\lab9_eboy.csproj.CoreCompileInputs.cache
+C:\Users\Home\Downloads\апр (1)\lab9_eboy\lab9_eboy\obj\Debug\lab9_eboy.exe
+C:\Users\Home\Downloads\апр (1)\lab9_eboy\lab9_eboy\obj\Debug\lab9_eboy.pdb

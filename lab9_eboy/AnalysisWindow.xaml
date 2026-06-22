@@ -1,0 +1,36 @@
+﻿<Window x:Class="lab9_eboy.AnalysisWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:lab9_eboy"
+        mc:Ignorable="d"
+        Title="AnalysisWindow" Height="450" Width="800">
+    <Grid Margin="15">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <Button Content="Назад" Width="100" Height="32" HorizontalAlignment="Left" 
+                Click="btnBack_Click" Margin="0,0,0,15"/>
+
+        <DataGrid x:Name="dataGrid" Grid.Row="1" AutoGenerateColumns="False" IsReadOnly="True"
+                  GridLinesVisibility="All" BorderBrush="#CCCCCC" Margin="0,0,0,15">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Количество элементов" Binding="{Binding Size}" Width="140"/>
+                <DataGridTextColumn Header="Битонная сортировка" Binding="{Binding BitonicSort}" Width="300"/>
+                <DataGridTextColumn Header="LSD Radix Sort" Binding="{Binding LSDSort}" Width="300"/>
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <Border Grid.Row="2" Background="#F8F8F8" BorderBrush="#DDDDDD" BorderThickness="1" Padding="15">
+            <TextBlock x:Name="tbAnalysisText" TextWrapping="Wrap" FontSize="13" LineHeight="20"/>
+        </Border>
+
+        <Button Content="Начать анализ" Grid.Row="2" HorizontalAlignment="Right" VerticalAlignment="Bottom"
+                Width="160" Height="38" Background="#4CAF50" Foreground="White" FontWeight="Bold"
+                Click="btnStartAnalysis_Click" Margin="0,0,0,10"/>
+    </Grid>
+</Window>
